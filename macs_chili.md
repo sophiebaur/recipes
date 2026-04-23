@@ -8,3 +8,9 @@
 - 1 pepper
 - 1 tbsp paprika
 - 1 tbsp chili powder
+
+## Preparation
+1. Dice onions and pepper
+2. Cook the ground beef
+3. Add onions and peppers
+4. Put mixture into crockpot
