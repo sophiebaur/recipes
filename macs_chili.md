@@ -5,8 +5,8 @@
 - 1 can black beans
 - 1 can kidney beans
 - 1 onion
-- 1 pepper
-- 1 tbsp paprika
+- 1 bell pepper
+- 1 tbsp smoked paprika
 - 1 tbsp chili powder
 
 ## Preparation
